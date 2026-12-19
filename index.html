@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#061627">
+  <meta name="description" content="Find freshwater fish, shrimp and plants for sale or trade from aquarium keepers near you. Free to use, with local pickup across the US.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>SlopFish — Local aquarium marketplace</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/instrument.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.6"/><path d="m16.3 16.3 5 5"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="store" viewBox="0 0 24 24"><path d="M4 12v9h16v-9M2 9l2-6h16l2 6a3.33 3.33 0 0 1-6.67 0 3.33 3.33 0 0 1-6.66 0A3.33 3.33 0 0 1 2 9ZM9 21v-5h6v5"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-12.6 8.3L3 21l1.3-5.1A9 9 0 1 1 21 11.5Z"/><path d="M8 10h8m-8 4h5"/></symbol>
+  </svg>
+  <a class="skip" href="#stock">Skip to search</a>
+      <header><div class="wrap bar">
+        <a class="brand" href="./" aria-label="SlopFish home"><img src="assets/mark.svg" alt="">SlopFish</a>
+        <nav id="menu" aria-label="Main">
+          <a href="https://swapfish.us/explore">Explore</a>
+          <a href="https://swapfish.us/stores">Local stores</a>
+          <a href="#how">How it works</a>
+          <a href="https://swapfish.us/fishroom">My Fishroom</a>
+          <a href="https://swapfish.us/messages">Messages</a>
+          <a class="mobile" href="https://swapfish.us/auth?mode=signin">Sign in</a>
+        </nav>
+        <div class="actions">
+          <a class="signin" href="https://swapfish.us/auth?mode=signin">Sign in</a>
+          <a class="button" href="https://swapfish.us/auth?next=/onboarding"><svg><use href="#store"/></svg><span>Open a free store</span></a>
+          <button class="mobile menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+        </div>
+      </div></header>
+  <main>
+    <section class="hero" aria-label="Freshwater marketplace">
+      <div class="water">
+        <img class="current" src="assets/betta.webp" fetchpriority="high" alt="An orange halfmoon betta with iridescent blue scales">
+        <img src="assets/shrimp.webp" alt="Red cherry shrimp on aquarium moss">
+        <img src="assets/tetra.webp" alt="Cardinal tetras among green plants">
+        <img src="assets/plants.webp" alt="Bubbles on the leaves of Anubias nana">
+      </div>
+      <div class="wrap content">
+        <div class="intro">
+          <h1>Find your next<br><em>tank mate.</em></h1>
+          <p>Buy and trade freshwater fish, shrimp, and plants with aquarium keepers near you.</p>
+          <form id="stock" role="search" method="get" action="https://swapfish.us/explore">
+            <label class="query"><svg><use href="#search"/></svg><input name="q" type="search" aria-label="Search fish, shrimp, or plants" placeholder="Search stock"></label>
+            <label class="zipcode"><svg><use href="#pin"/></svg><input name="zip" aria-label="US ZIP code" placeholder="ZIP code" inputmode="numeric" pattern="[0-9]{5}" title="Enter a five-digit US ZIP code" maxlength="5" autocomplete="postal-code"></label>
+            <button class="button" aria-label="Search listings"><span>Search</span><svg><use href="#search"/></svg></button>
+          </form>
+          <div class="terms"><span><svg><use href="#check"/></svg>Zero fees</span><span><svg><use href="#pin"/></svg>Local pickup only</span></div>
+        </div>
+        <div class="gallery" role="group" aria-label="Featured species">
+          <a class="caption" href="https://swapfish.us/explore?q=Halfmoon+betta" aria-live="polite" aria-atomic="true"><strong>Halfmoon betta</strong><i>Betta splendens</i></a>
+          <button aria-label="Previous species"><svg><use href="#chevron"/></svg></button>
+          <button aria-label="Next species"><svg><use href="#chevron"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section class="wrap categories">
+      <div class="heading"><h2>Browse by category</h2><a href="https://swapfish.us/explore"><svg><use href="#grid"/></svg>View all listings</a></div>
+      <div class="grid">
+        <a href="https://swapfish.us/freshwater-fish"><img src="assets/tetra.webp" alt=""><span>Freshwater<br>fish</span><svg><use href="#chevron"/></svg></a>
+        <a href="https://swapfish.us/freshwater-shrimp"><img src="assets/shrimp.webp" alt=""><span>Shrimp &amp;<br>inverts</span><svg><use href="#chevron"/></svg></a>
+        <a href="https://swapfish.us/aquatic-plants"><img src="assets/plants.webp" alt=""><span>Aquatic<br>plants</span><svg><use href="#chevron"/></svg></a>
+      </div>
+    </section>
+    <section class="wrap listings">
+      <div class="heading"><h2>Featured listings</h2><div class="filters"><a href="https://swapfish.us/explore?trade=1">Open to trade</a><a href="https://swapfish.us/explore?cat=plant&amp;pestFree=1">Pest-free plants</a></div></div>
+      <p class="asof">Stock as of Dec 18, 2026</p>
+      <div class="grid">
+        <a href="https://swapfish.us/listings/DkqulnM6BXvCCNjuoG57">
+          <div><img loading="lazy" src="assets/listing-0.webp" alt=""><span>Local tap raised</span></div>
+          <h3>Platinum Dumbo Redtail Guppy</h3><strong>$10 <small>each</small></strong>
+          <p><svg><use href="#pin"/></svg>Black Mountain, NC · 15 available</p>
+          <small>@adamr</small>
+        </a>
+        <a href="https://swapfish.us/listings/efGZQHLz1hsFI9OeYcFq">
+          <div><img loading="lazy" src="assets/listing-1.webp" alt=""><span>WYSIWYG</span></div>
+          <h3>King Lyretail Swordtail males</h3><strong>$25 <small>each</small></strong>
+          <p><svg><use href="#pin"/></svg>Raleigh, NC · 3 available</p>
+          <small>@bobstropicals1225gmailco</small>
+        </a>
+        <a href="https://swapfish.us/listings/URnyKYLjysQ5qINhUD3Q">
+          <div><img loading="lazy" src="assets/listing-2.webp" alt=""><span>WYSIWYG</span></div>
+          <h3>Red Koi Halfmoon-Male</h3><strong>$35 <small>each</small></strong>
+          <p><svg><use href="#pin"/></svg>Wilmington, NC · 1 available</p>
+          <small>@coastalgemsbettas</small>
+        </a>
+      </div>
+    </section>
+    <section id="how">
+      <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="grid">
+        <li><h3>Find a match</h3><p>Search by ZIP code and check the seller’s water parameters against your tank.</p></li>
+        <li><h3>Make a deal</h3><p>Message the seller to reserve stock or offer a trade from your Fishroom.</p></li>
+        <li><h3>Meet for pickup</h3><p>Agree on a public meeting spot. Confirm the handoff in chat to leave a review.</p></li>
+      </ol>
+      </div>
+    </section>
+    <section class="wrap faq">
+      <h2>Common questions</h2>
+      <div>
+        <details><summary>What’s free?</summary><p>You can browse without an account. Messaging, trades, inventory, and your store are free too. SwapFish takes no commission. Sellers set their own prices.</p></details>
+        <details><summary>Why local pickup?</summary><p>You can see the stock before taking it home and avoid shipping delays and temperature swings.</p></details>
+        <details><summary>How do holds and reviews work?</summary><p>When both sides accept an offer in chat, the stock goes on hold. After pickup, each person can leave a blind review.</p></details>
+        <details><summary>Can other people see my address?</summary><p>SwapFish uses your ZIP code to estimate distance. Your street address stays private. Choose a public spot for pickup.</p></details>
+        <details><summary>What can I list?</summary><p>Freshwater aquarium fish, invertebrates, and aquatic plants allowed in your area. Check the <a href="https://swapfish.us/safety">species rules</a> before listing.</p></details>
+      </div>
+    </section>
+    <section class="sell">
+      <div class="wrap">
+        <h2>Have extras <em>in your tank?</em></h2>
+        <p>List what’s ready to go and share your own store link.</p>
+        <a class="button" href="https://swapfish.us/auth?next=/onboarding"><svg><use href="#store"/></svg>Open a free store</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="SlopFish home"><img src="assets/mark.svg" alt="">SlopFish</a>
+      <nav aria-label="Account"><a href="https://swapfish.us/fishroom">My Fishroom</a><a href="https://swapfish.us/messages">Messages</a><a href="https://swapfish.us/stores">Local stores</a></nav>
+      <nav aria-label="Resources"><a href="https://swapfish.us/guides">Field guides</a><a href="https://swapfish.us/blog">Blog</a><a href="https://swapfish.us/help">Breeder guide &amp; help</a></nav>
+      <nav aria-label="Support"><a href="https://swapfish.us/safety">Pickup &amp; species rules</a><a href="https://swapfish.us/contact">Contact</a><a href="https://swapfish.us/help">Terms &amp; privacy</a></nav>
+      <small>SlopFish is an independent design mockup · Listings are a snapshot. Search and account links open swapfish.us.</small>
+    </div>
+  </footer>
+  <nav aria-label="Marketplace shortcuts" class="shortcuts">
+    <a href="https://swapfish.us/explore"><svg><use href="#search"/></svg>Explore</a>
+    <a href="https://swapfish.us/stores"><svg><use href="#store"/></svg>Stores</a>
+    <a href="https://swapfish.us/fishroom"><svg viewBox="0 0 24 24"><path d="M2 4h20M3 4v16h18V4M3 9q3-2 6 0t6 0 6 0M10 15q3-4 8 0-5 4-8 0l-3-2v4Z"/></svg>Fishroom</a>
+    <a href="https://swapfish.us/messages"><svg><use href="#chat"/></svg>Messages</a>
+  </nav>
+</body>
+</html>
