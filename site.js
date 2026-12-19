@@ -11,10 +11,10 @@ toggle.addEventListener('click', () => {
   if (menu.classList.contains('open')) menu.querySelector('a').focus({ preventScroll: true });
 });
 document.querySelector('header').addEventListener('focusout', event => {
-  if (!event.currentTarget.contains(event.relatedTarget)) setMenu(false);
+  if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setMenu(false);
 });
 document.addEventListener('click', event => {
-  if (!toggle.contains(event.target)) setMenu(false);
+  if (!toggle.contains(event.target) && event.target !== menu) setMenu(false);
 });
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && menu.classList.contains('open')) {

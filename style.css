@@ -6,7 +6,8 @@ body,h1,h2,h3,p,ol{margin:0}
 a{color:inherit;text-decoration:none}
 button,input{font:inherit;color:inherit;background:none;border:none;padding:0}
 button{cursor:pointer}
-:focus-visible{outline:3px solid #209ef1;outline-offset:4px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+:is(header,.gallery,.sell,footer,.shortcuts) :focus-visible{outline-color:var(--butter)}
 svg{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;flex:none}
 .symbols{position:absolute;width:0;height:0}
 .wrap{width:min(100% - 2 * var(--gutter),1480px);margin-inline:auto}
@@ -59,7 +60,9 @@ form .button svg{display:none}
 .caption i{font-size:.9rem;color:#e2ece9}
 .gallery button,.categories .grid svg{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff91;background:#031c213d;backdrop-filter:blur(12px);transition:color .2s,background .2s,border-color .2s}
 .gallery button:first-of-type svg{transform:rotate(180deg)}
-.gallery button:hover,.categories .grid a:hover svg{color:var(--ink);background:var(--butter);border-color:var(--butter)}
+@media(hover:hover){
+  .gallery button:hover,.categories .grid a:hover svg{color:var(--ink);background:var(--butter);border-color:var(--butter)}
+}
 h2{font-size:clamp(2.1rem,3.05vw,3.45rem)}
 .heading{justify-content:space-between;gap:12px;margin-bottom:26px}
 .heading a{gap:8px;color:#253958;font-weight:650}
@@ -74,7 +77,9 @@ h2{font-size:clamp(2.1rem,3.05vw,3.45rem)}
 .grid img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:70% center;transition:transform .6s cubic-bezier(.22,.75,.28,1)}
 .grid a:hover img{transform:scale(1.06)}
 .categories .grid svg{width:36px;height:36px;padding:8px}
-.filters{display:flex;gap:20px}
+.filters{display:flex;flex-wrap:wrap;gap:10px}
+.filters a{min-height:40px;padding:0 13px;border-radius:30px;border:1px solid #899098;font-size:.9375rem}
+.filters a:hover{background:var(--butter);text-decoration:none;border-color:transparent}
 .faq{display:grid;grid-template-columns:1fr 2fr;gap:var(--gap);padding-block:clamp(45px,5vw,88px)}
 .faq h2{max-width:9ch}
 details+details{border-top:1px solid #d8d6cd}
@@ -91,7 +96,6 @@ details a{text-decoration:underline}
 .listings a>small{grid-column:1/-1;overflow-wrap:anywhere}
 .listings .grid a{display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-content:start}
 .listings .grid div{grid-column:1/-1;aspect-ratio:1.7;margin-bottom:12px}
-.listings a:nth-child(3) img{object-position:50% 28%}
 .listings a:first-child img{object-position:50% 43%}
 h3,.listings strong{font-size:clamp(1.125rem,1.4vw,1.55rem);letter-spacing:-.035em;line-height:1.22}
 .listings small,.listings p,#how p{color:#555d68;font-weight:400}
@@ -125,7 +129,7 @@ footer small{grid-column:1/-1;border-top:1px solid #ffffff29;padding-top:24px;co
     .grid a,.grid li{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 26%}
   }
 }
-@media(max-width:1170px){
+@media(max-width:1220px){
   :root{--gutter:4.5vw}
   .bar{gap:24px;font-size:.94rem}
   .actions{gap:22px}
@@ -155,7 +159,7 @@ footer small{grid-column:1/-1;border-top:1px solid #ffffff29;padding-top:24px;co
   .menu-toggle[aria-expanded=true] span{transform:translateY(4px) rotate(45deg)}
   .menu-toggle[aria-expanded=true] span+span{transform:translateY(-4px) rotate(-45deg)}
   .signin,header nav{display:none}
-  header nav.open{display:grid;gap:0;position:absolute;right:0;top:95%;background:#0a2033;border:1px solid #ffffff30;box-shadow:0 16px 50px #0006;padding:12px;border-radius:20px;width:min(320px,100%)}
+  header nav.open{display:grid;overflow-y:auto;max-height:calc(100dvh - var(--bar));gap:0;position:absolute;right:0;top:95%;background:#0a2033;border:1px solid #ffffff30;box-shadow:0 16px 50px #0006;padding:12px;border-radius:20px;width:min(320px,100%)}
   header nav a{padding:12px 18px;border-radius:10px}
   header nav a:hover{background:#ffffff10}
   .hero{min-height:calc(570px - var(--bar))}
@@ -186,11 +190,11 @@ footer small{grid-column:1/-1;border-top:1px solid #ffffff29;padding-top:24px;co
   .water img,.water img:not(:first-child){width:100%;height:100%;object-fit:cover;object-position:94% 50%;mask-image:none}
   .water img:not(:first-child){object-position:95% 50%}
   .hero:after{background:radial-gradient(ellipse 52% 18% at 8% min(69vw,335px),#061627c9,transparent)}
-  .content{padding-top:min(72vw,366px);padding-bottom:34px}
-  .gallery{left:0;right:auto;bottom:auto;top:min(38vw,196px);display:grid;grid-template-columns:auto auto;gap:7px;justify-items:start}
+  .content{flex-direction:column;align-items:start;padding-top:min(38vw,196px);padding-bottom:34px}
+  .gallery{position:static;order:-1;display:grid;grid-template-columns:auto auto;gap:7px;justify-items:start;min-height:min(34vw,170px);padding-bottom:22px;align-content:start}
   .caption{grid-column:1/-1;font-size:.875rem;text-align:left;margin:0;text-shadow:0 1px 6px #000,0 1px 3px #000}
   .caption i{font-size:.8rem}
-  .gallery button{width:40px;height:40px}
+  .gallery button{width:44px;height:44px}
   .intro{width:100%}
   h1{font-size:clamp(2.5rem,12.1vw,4.4rem)}
   .intro p{font-size:1.0625rem;max-width:25em;margin:17px 0 22px}
